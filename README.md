@@ -8,4 +8,4 @@ Para instalar: no Foundry, **Sistemas de Jogo → Instalar Sistema**, cole no ca
 https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/system.json
 ```
 
-Build atual: 0.4.0 (ficha + combate + reações e posição, em teste). Licença ORC; crédito yAce_; feito com auxílio de IAs generativas.
+Build atual: 0.4.1 (ficha + combate + reações e posição, em teste). Licença ORC; crédito yAce_; feito com auxílio de IAs generativas.

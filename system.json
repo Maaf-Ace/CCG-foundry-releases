@@ -114,6 +114,6 @@
   },
   "license": "LICENSE.md",
   "socket": true,
-  "download": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/ccg.zip",
+  "download": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/ccg-0.6.6.zip",
   "manifest": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/system.json"
 }

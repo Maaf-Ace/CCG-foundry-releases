@@ -1,0 +1,91 @@
+{
+  "id": "ccg",
+  "title": "Comissão de Contramedida Ghoul",
+  "description": "Sistema de RPG de investigadores da CCG em Tokyo Ghoul, sobre o motor do Pathfinder 2e (Remaster). Livro de regras v0.5 por yAce_, feito com o auxílio de IAs generativas. Material de fã, sem fins comerciais.",
+  "version": "0.3.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "yAce_"
+    }
+  ],
+  "esmodules": [
+    "module/ccg.mjs"
+  ],
+  "styles": [
+    "styles/ccg.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "investigador": {
+        "htmlFields": [
+          "biography",
+          "notes.diario"
+        ]
+      },
+      "ghoul": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    },
+    "Item": {
+      "quinque": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "arma": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armadura": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "equipamento": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "talento": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "acao": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "habilidadeGhoul": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "initiative": "1d20 + @perception.mod",
+  "primaryTokenAttribute": "hp",
+  "grid": {
+    "distance": 1.5,
+    "units": "m"
+  },
+  "license": "LICENSE.md",
+  "socket": true,
+  "manifest": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/system.json",
+  "download": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/ccg.zip",
+  "url": "https://github.com/Maaf-Ace/CCG-foundry-releases"
+}

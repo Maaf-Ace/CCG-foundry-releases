@@ -8,4 +8,4 @@ Para instalar: no Foundry, **Sistemas de Jogo → Instalar Sistema**, cole no ca
 https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/system.json
 ```
 
-Build atual: 0.5.0 (ficha + combate + reações + curas + Ghouls pelo livro, em teste). Licença ORC; crédito yAce_; feito com auxílio de IAs generativas.
+Build atual: 0.6.3 (ficha com guarda, cobertura e cura; compêndios de quinques, armaduras e armas convencionais; em teste). Licença ORC; crédito yAce_; feito com auxílio de IAs generativas.

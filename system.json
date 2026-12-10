@@ -2,7 +2,7 @@
   "id": "ccg",
   "title": "Comissão de Contramedida Ghoul",
   "description": "Sistema de RPG de investigadores da CCG em Tokyo Ghoul, sobre o motor do Pathfinder 2e (Remaster). Livro de regras v0.5 por yAce_, feito com o auxílio de IAs generativas. Material de fã, sem fins comerciais.",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -22,6 +22,11 @@
     {
       "lang": "pt-BR",
       "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English (textos em pt-BR)",
       "path": "lang/pt-BR.json"
     }
   ],

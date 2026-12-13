@@ -2,7 +2,7 @@
   "id": "ccg",
   "title": "Comissão de Contramedida Ghoul",
   "description": "Sistema de RPG de investigadores da CCG em Tokyo Ghoul, sobre o motor do Pathfinder 2e (Remaster). Livro de regras v0.5 por yAce_, feito com o auxílio de IAs generativas. Material de fã, sem fins comerciais.",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -60,6 +60,13 @@
       "label": "Ações",
       "path": "packs/acoes",
       "type": "Item",
+      "system": "ccg"
+    },
+    {
+      "name": "condicoes",
+      "label": "Condições",
+      "path": "packs/condicoes",
+      "type": "JournalEntry",
       "system": "ccg"
     },
     {
@@ -143,5 +150,5 @@
   "license": "LICENSE.md",
   "socket": true,
   "manifest": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/system.json",
-  "download": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/ccg-0.9.4.zip"
+  "download": "https://raw.githubusercontent.com/Maaf-Ace/CCG-foundry-releases/main/ccg-0.9.5.zip"
 }
